@@ -1,0 +1,55 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.*.local
+backend/.DS_Store
+backend/*.log
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.DS_Store
+frontend/build/
+frontend/dist/
+frontend/*.log
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.env
+Thumbs.db
+.AppleDouble
+.LSOverride
+
+# Database
+*.sql.bak
+database.db
+
+# Build files
+.cache/
+dist/
+build/
+out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+TODO.txt
+notes.md
